@@ -1,16 +1,43 @@
-## Hi there 👋
+Hi, I'm Rajendra Patil 👋
+Software Engineer II (SDE2) @ MetLife
 
-<!--
-**RajendraPatil98/RajendraPatil98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend-focused Software Engineer (SDE2) with 4+ years of experience building scalable applications using Java and Spring Boot. Passionate about problem-solving, system design, and backend architecture.
 
-Here are some ideas to get you started:
+Tech Stack:
+->Java
+->Spring Boot
+->MySQL
+->Redis
+->Kafka
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently Exploring:
+->Scalable Backend Systems
+->Distributed Architecture
+->System Design
+->Backend Development
+
+Featured Projects:
+🍔 Food Delivery Application
+  ->https://github.com/RajendraPatil98/backend
+  ->https://github.com/RajendraPatil98/Foodies-Frontend
+  ->https://github.com/RajendraPatil98/Admin-Frontend
+  
+🎬 Movie Ticket Booking System
+  ->https://github.com/RajendraPatil98/Movie-ticket-booking-application
+  
+🎨 Ghibli Application
+  ->https://github.com/RajendraPatil98/Ghibli-Backend
+  ->https://github.com/RajendraPatil98/Ghibli-Frontend
+  
+Competitive Programming:
+ ->https://leetcode.com/u/patilrajendra5198/
+ 
+Areas of Interest:
+->Backend Development
+->Microservices
+->Scalable Systems
+->Distributed Architecture
+->System Design
+
+📫 Reach Me At:
+ ->Email: patilrajendra5198@gmail.com
